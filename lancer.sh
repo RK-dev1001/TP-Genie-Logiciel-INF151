@@ -1,0 +1,1 @@
+javac MainTest.java && java -cp .:sqlite-jdbc.jar MainTest
